@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SABORÉ | Explorador Gastronómico</title>
+  <meta name="description" content="SABORÉ: un recetario para descubrir culturas, platillos e ingredientes de todo el mundo.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍜%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h2 class="brand">✳ SABORÉ</h2>
+      <div class="caption">ATLAS GASTRONÓMICO</div>
+      <hr>
+
+      <div class="navlabel">NAVEGACIÓN</div>
+      <nav id="nav" aria-label="Navegación">
+        <button type="button" data-page="home">Inicio</button>
+        <button type="button" data-page="explore">Explorar recetas</button>
+        <button type="button" data-page="category">Por categoría</button>
+        <button type="button" data-page="area">Por país</button>
+        <button type="button" data-page="fav">♥ Mis favoritos</button>
+      </nav>
+      <hr>
+
+      <h3 class="side-title">🔎 Búsqueda rápida</h3>
+      <form id="quickForm" autocomplete="off">
+        <label for="quickTerm">Nombre del platillo</label>
+        <input id="quickTerm" type="text" placeholder="Ej. Arrabiata, sushi, tacos...">
+        <button class="btn wide" type="submit">Buscar en SABORÉ</button>
+      </form>
+      <hr>
+      <div class="subtle">Conectado a TheMealDB API · Datos de recetas internacionales</div>
+    </aside>
+
+    <div class="content">
+      <section class="hero" id="hero">
+        <div class="eyebrow">SABORÉ &nbsp; / &nbsp; ATLAS GASTRONÓMICO</div>
+        <h1>Viaja por el mundo.<br>Empieza por el sabor.</h1>
+        <p>Un recetario para descubrir nuevas culturas, conocer sus platillos y encontrar inspiración en cada ingrediente.</p>
+      </section>
+
+      <main id="main" aria-live="polite"></main>
+
+      <hr>
+      <div class="subtle">SABORÉ · HTML + CSS + JavaScript + Python en Vercel + TheMealDB API · Proyecto académico</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
